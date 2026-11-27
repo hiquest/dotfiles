@@ -14,6 +14,7 @@ Plug 'github/copilot.vim'
 Plug 'tpope/vim-endwise'             " Auto-closing language-specific constructs
 Plug 'alvan/vim-closetag'            " Auto-close for HTML tags
 Plug 'preservim/nerdtree'
+Plug 'jim-at-jibba/micropython.nvim'
 
 " === VISUAL ===
 Plug 'sainnhe/everforest' " colorscheme
@@ -25,7 +26,7 @@ Plug 'airblade/vim-gitgutter' " Shows what is changed in a sidebar
 
 Plug 'neoclide/coc.nvim', {'branch': 'release'}
 
-Plug 'nvim-treesitter/nvim-treesitter'
+" Plug 'nvim-treesitter/nvim-treesitter'
 
 " Ruby
 Plug 'vim-ruby/vim-ruby'
@@ -272,3 +273,8 @@ nnoremap Q ggVG
 
 " Git blame
 nnoremap <leader>5 :Git blame<cr>
+
+
+
+
+lua vim.keymap.set("n", "<leader>mr", require("micropython_nvim").run)

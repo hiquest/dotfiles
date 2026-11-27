@@ -66,8 +66,19 @@ eval "$(rbenv init - zsh)"
 # ==============
 source ~/z/z.sh
 
+# ==============
+# fzf
+# ==============
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
-export PATH="$HOME/.local/bin:$PATH"
 
 # podman
 export DOCKER_HOST="unix://$(podman machine inspect --format '{{.ConnectionInfo.PodmanSocket.Path}}')"
+
+# ==============
+# claude ?
+# ==============
+export PATH="$HOME/.local/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/yanis/.lmstudio/bin"
+# End of LM Studio CLI section

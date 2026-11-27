@@ -98,7 +98,7 @@ cn() {
 }
 
 # =================
-# mt
+# mt sync
 # =================
-alias mt="~/projects/mt/scripts/mt.sh"
-alias mts="~/projects/mt/scripts/mt_sync.sh"
+alias mt="/Users/$(whoami)/projects/mt/scripts/mt.sh"
+alias mts="/Users/$(whoami)/projects/mt/scripts/mt_sync.sh"
