@@ -44,6 +44,7 @@ add-zsh-hook chpwd set_tab_title_to_cwd
 # imports
 # ==============
 source $HOME/.aliases
+source $HOME/projects/candl/candl-app/script/aws/candl.zsh
 source $HOME/.secrets
 
 export EDITOR='nvim'
@@ -67,3 +68,6 @@ source ~/z/z.sh
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 export PATH="$HOME/.local/bin:$PATH"
+
+# podman
+export DOCKER_HOST="unix://$(podman machine inspect --format '{{.ConnectionInfo.PodmanSocket.Path}}')"
